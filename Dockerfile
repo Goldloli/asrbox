@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.5 AS web-builder
+FROM oven/bun:1.5.0 AS web-builder
 
 WORKDIR /src
 COPY package.json bun.lock ./
